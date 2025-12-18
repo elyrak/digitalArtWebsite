@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About | Digital Art</title>
+
+<style>
+* { box-sizing: border-box; transition: background-color 0.3s, color 0.3s; }
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #f6f6f2;
+    color: #333;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #ddd;
+}
+
+header {
+    background: #e8eadf;
+    padding: 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+body.dark-mode header {
+    background-color: #2b2b2b;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+body.dark-mode header h1 {
+    color: #fff;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-size: .9rem;
+}
+
+body.dark-mode nav a {
+    color: #ccc;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    height: 450px;
+    background: url("https://i.pinimg.com/1200x/85/9b/72/859b72ba61b060b0fe83d53a787a490a.jpg") center/cover;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.intro p {
+    max-width: 600px;
+    margin: auto;
+    color: #666;
+    line-height: 1.6;
+}
+
+body.dark-mode .intro p {
+    color: #ddd;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px 80px 80px;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .card {
+    background: #2b2b2b;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.card p {
+    font-size: .85rem;
+    color: #666;
+}
+
+body.dark-mode .card p {
+    color: #ddd;
+}
+
+footer {
+    background: #e8eadf;
+    text-align: center;
+    padding: 20px;
+    font-size: .85rem;
+    color: #666;
+}
+
+body.dark-mode footer {
+    background-color: #2b2b2b;
+    color: #ccc;
+}
+
+/* DARK MODE BUTTON */
+.dark-mode-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+    z-index: 100;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .dark-mode-toggle {
+    background-color: #fff;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Digital Art Studies</h1>
+<nav>
+<a href="dashboard.html">Home</a>
+<a href="about.html">About</a>
+<a href="issues.html">Issues</a>
+<a href="impact.html">Impact</a>
+<a href="solutions.html">Solutions</a>
+</nav>
+</header>
+
+<section class="hero"></section>
+
+<section class="intro">
+<h2>About Digital Art</h2>
+<p>
+Digital art is a form of artistic expression that uses digital technology
+as its primary medium. It emerged alongside the development of computers
+and has evolved with advancements in software and the internet.
+</p>
+</section>
+
+<section class="gallery">
+<div class="card">
+<img src="https://i.pinimg.com/736x/73/5f/2e/735f2e7afaea52cb5fe5c95361358677.jpg">
+<h3>History</h3>
+<p>Digital art began in the 1950s–60s when artists used early computers and algorithms to generate images. In the 1970s–80s, pixel-based graphics, video games, and early computer visuals expanded creative possibilities. The 1990s brought personal computers, powerful software like Photoshop, and internet-based art. </p>
+<p>During the 2000s, artists focused on interactivity, data, and installations using programming tools. In the 2010s, VR/AR and AI became major creative tools. Since the 2020s, blockchain and NFTs have changed how digital art is shared and owned, while AI and generative systems continue to reshape the field.</p>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/1200x/7f/41/a7/7f41a7ba2a7324b52f695fbde32d654d.jpg">
+<h3>Technology</h3>
+<p>Artists use tablets, software, and AI to expand creative possibilities. Art about technology explores how machines, digital tools, and digital systems shape human life. Artists use media such as computers, video, code, and artificial intelligence to reflect on innovation, communication, and the changing relationship between humans and machines.</p>
+<p>This type of art often raises questions about identity, control, ethics, and the future. It can celebrate technological progress or critique its impact, encouraging viewers to think more deeply about how technology affects society and everyday experience.</p>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/1200x/31/f5/d6/31f5d614e6c95bb08f5523a288fe71a6.jpg">
+<h3>Global Reach</h3>
+<p>Digital platforms allow artists to share work across cultures and borders. Technology-based art has a global reach, crossing national and cultural boundaries through the internet and digital platforms. Artists can share their work instantly with audiences around the world, allowing ideas, styles, and innovations to circulate rapidly. This global accessibility helps connect diverse communities and gives visibility to voices that may be underrepresented in traditional art spaces.</p>
+<p>At the same time, global reach allows artists to address worldwide issues such as climate change, surveillance, globalization, and digital inequality. By using technology, art becomes a shared international language that encourages dialogue and understanding across different cultures and societies.</p>
+</div>
+</section>
+
+<footer>STS Project © 2025</footer>
+
+<!-- DARK MODE BUTTON -->
+<button class="dark-mode-toggle" onclick="toggleDarkMode()">Dark Mode</button>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    const btn = document.querySelector('.dark-mode-toggle');
+    btn.textContent = document.body.classList.contains('dark-mode') ? 'Light Mode' : 'Dark Mode';
+}
+</script>
+
+</body>
+</html>
